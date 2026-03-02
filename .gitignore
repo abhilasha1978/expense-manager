@@ -2,3 +2,7 @@ expenses.json
 __pycache__/
 *.pyc
 .env
+venv/
+.vscode/
+*.pem
+.DS_Store
